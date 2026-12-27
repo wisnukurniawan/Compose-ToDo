@@ -100,7 +100,7 @@ test-androidx-ext = { group = "androidx.test.ext", name = "junit-ktx", version =
 test-androidx-junit = { group = "androidx.test.ext", name = "junit", version = "1.3.0" }
 test-androidx-runner = { group = "androidx.test", name = "runner", version = "1.7.0" }
 test-androidx-rules = { group = "androidx.test", name = "rules", version = "1.7.0" }
-test-androidx-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version = "2.3.0" }
+test-androidx-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version = "2.4.1" }
 test-coroutines = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
 test-junit = { group = "junit", name = "junit", version = "4.13.2" }
 test-robolectric = { group = "org.robolectric", name = "robolectric", version = "4.16" }
